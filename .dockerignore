@@ -1,0 +1,13 @@
+.git
+.gitignore
+.venv
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+artifacts/
+datasets/
+bk_pre_statsbomb_project/
+*.egg-info/

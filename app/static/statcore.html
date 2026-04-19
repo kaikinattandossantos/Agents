@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>StatCore | Real-Time Sports Prediction</title>
+    <meta
+      name="description"
+      content="StatCore transforma jogos ao vivo em leitura comportamental realtime com 40 modelos mínimos por lance, agents especializados e IA que detecta quando um novo modelo precisa nascer."
+    />
+    <link rel="stylesheet" href="/assets/statcore.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header reveal">
+        <a class="logo-wrap" href="/" aria-label="StatCore">
+          <img src="/assets/statcore-logo.png" alt="StatCore" class="logo-image" />
+        </a>
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="#platform">Plataforma</a>
+          <a href="#simulation">Simulação</a>
+          <a href="#models">Modelos</a>
+          <a href="#cta">Acesso</a>
+        </nav>
+        <a class="nav-cta" href="#cta">Solicitar acesso</a>
+      </header>
+
+      <section class="hero reveal">
+        <div class="hero-copy">
+          <div class="hero-topline">
+            <span class="eyebrow">Plataforma de inteligência realtime</span>
+            <div class="hero-badge">LM + event intelligence</div>
+          </div>
+          <h1>O jogo entra lance a lance. O StatCore devolve leitura, risco e decisão em tempo real.</h1>
+          <p id="brand-summary" class="hero-summary">
+            Análise comportamental realtime de jogos ao vivo com 40 modelos mínimos por
+            evento, agents especializados e uma IA que detecta quando o jogo pede um novo
+            modelo.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#cta">Solicitar acesso</a>
+            <a class="secondary-button" href="#simulation">Explorar o motor</a>
+          </div>
+          <div id="hero-metrics" class="hero-metrics"></div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-visual-head">
+            <div>
+              <span class="eyebrow dark">Pipeline vivo de decisão</span>
+              <h2>Do evento bruto até o alerta que vai para narrador, comentarista e operação.</h2>
+            </div>
+            <div class="live-dot">
+              <span></span>
+              ouvindo agora
+            </div>
+          </div>
+
+          <div class="signal-board">
+            <div class="flow-column">
+              <div class="flow-card accent">
+                <small>1. Ingestão</small>
+                <strong>Evento bruto entra</strong>
+                <span>tempo, ator, posse, zona, pressão, incidente e contexto do placar</span>
+              </div>
+              <div class="flow-card">
+                <small>2. Estado</small>
+                <strong>O jogo vira memória viva</strong>
+                <span>placar, momentum, territorialidade, comportamento, matchup e contexto tático</span>
+              </div>
+              <div class="flow-card">
+                <small>3. Scoring</small>
+                <strong>40 modelos mínimos por lance</strong>
+                <span>player, form, threat, transição, pressing, tática, risco, narrativa e confiança</span>
+              </div>
+              <div class="flow-card success">
+                <small>4. Ação</small>
+                <strong>Leitura pronta para produto</strong>
+                <span>alertas, narrativa, highlight, push e sinal para criação de novos modelos</span>
+              </div>
+            </div>
+
+            <div class="hero-visual-side">
+              <div class="signal-mini-card">
+                <small>Engine realtime</small>
+                <strong>40 modelos</strong>
+                <span>mínimo por evento antes da saída final</span>
+              </div>
+              <div class="signal-mini-card">
+                <small>LM layer</small>
+                <strong>10 agents</strong>
+                <span>narração, estatística, comportamento, tática e segurança</span>
+              </div>
+              <div class="signal-mini-card">
+                <small>Gap detector</small>
+                <strong>Novo modelo nasce</strong>
+                <span>quando a IA detecta padrão importante ainda não coberto</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="platform" class="proof-strip reveal">
+        <div class="proof-intro">
+          <span class="eyebrow">Por que parece uma startup de produto</span>
+          <h2>Porque não é só dashboard. É um core analítico operando como software de decisão ao vivo.</h2>
+        </div>
+        <div class="proof-grid">
+          <article class="proof-card">
+            <small>Realtime by design</small>
+            <strong>Evento a evento</strong>
+            <p>O pipeline é recalculado a cada atualização, não só por janelas fixas ou relatórios atrasados.</p>
+          </article>
+          <article class="proof-card">
+            <small>Model-first</small>
+            <strong>40 modelos mínimos</strong>
+            <p>O dado não vai direto para texto. Ele atravessa múltiplas camadas de inferência antes da narrativa.</p>
+          </article>
+          <article class="proof-card">
+            <small>Adaptive intelligence</small>
+            <strong>IA cria backlog de modelos</strong>
+            <p>Se um padrão relevante ainda não tem explicação formal, o sistema registra a lacuna e pede evolução do stack.</p>
+          </article>
+          <article class="proof-card">
+            <small>Operational output</small>
+            <strong>Pronto para produto</strong>
+            <p>Serve narrador, comentarista, mesa analítica, mídia, trading e times de operação em uma mesma camada.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="showcase reveal">
+        <div class="section-head centered">
+          <span class="eyebrow">Stack analítico para acompanhar partidas ao vivo</span>
+          <h2>Command center do jogo ao vivo.</h2>
+          <p class="section-copy">
+            Uma camada limpa para produto e operação, com leitura do jogo, estado do motor,
+            modelos mais sensíveis e agentes prontos para interpretação.
+          </p>
+        </div>
+        <div class="showcase-window">
+          <div class="window-topbar">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="window-grid">
+            <aside class="window-rail">
+              <div class="rail-chip active">Live feed</div>
+              <div class="rail-chip">Models</div>
+              <div class="rail-chip">Signals</div>
+              <div class="rail-chip">Agents</div>
+            </aside>
+            <div class="window-main">
+              <div class="window-kpis">
+                <article class="kpi-card primary">
+                  <small>Threat escalation</small>
+                  <strong>82.4</strong>
+                  <span>pressão ofensiva em alta</span>
+                </article>
+                <article class="kpi-card">
+                  <small>Match state</small>
+                  <strong>77.5</strong>
+                  <span>vantagem contextual estabilizada</span>
+                </article>
+                <article class="kpi-card success">
+                  <small>Alert priority</small>
+                  <strong>91.0</strong>
+                  <span>highlight pronto para operação</span>
+                </article>
+              </div>
+              <div class="window-lanes">
+                <div class="lane-card">
+                  <small>Entrada</small>
+                  <strong>Passe vertical para a área</strong>
+                  <span>lance normalizado em 42 ms</span>
+                </div>
+                <div class="lane-card">
+                  <small>Leitura</small>
+                  <strong>7 modelos reagem juntos</strong>
+                  <span>chance, ameaça, rebote, tática e confiança</span>
+                </div>
+                <div class="lane-card">
+                  <small>Saída</small>
+                  <strong>Narrativa pronta</strong>
+                  <span>narrador, comentarista e alerta sincronizados</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="strip reveal">
+        <div class="strip-copy">
+          <span class="eyebrow">O que torna o StatCore diferente</span>
+          <h2>Se o jogo muda, o nosso motor recalcula. Se o padrão não cabe em nenhum modelo, a IA pede outro.</h2>
+        </div>
+        <div id="differentials" class="differentials"></div>
+      </section>
+
+      <section id="simulation" class="simulation reveal">
+        <div class="section-head">
+          <span class="eyebrow">Simulação realtime</span>
+          <h2>Como o dado chega no motor e o que os modelos devolvem em cada lance.</h2>
+        </div>
+        <div class="simulation-grid">
+          <article class="simulation-panel">
+            <div class="simulation-controls">
+              <button id="prev-step" class="ghost-button" type="button">Anterior</button>
+              <div id="simulation-counter" class="counter-pill">01 / 06</div>
+              <button id="next-step" class="ghost-button" type="button">Próximo</button>
+            </div>
+            <div id="simulation-stage" class="simulation-stage"></div>
+          </article>
+          <aside class="simulation-sidebar">
+            <div class="panel-card">
+              <small class="mini-label">Estado normalizado</small>
+              <p id="normalized-state" class="panel-copy"></p>
+            </div>
+            <div class="panel-card">
+              <small class="mini-label">Resultado esperado</small>
+              <p id="expected-outcome" class="panel-copy"></p>
+            </div>
+            <div class="panel-card">
+              <small class="mini-label">Agent em foco</small>
+              <p id="agent-focus" class="panel-copy"></p>
+            </div>
+            <div class="panel-card">
+              <small class="mini-label">Modelos mais impactados</small>
+              <div id="impact-list" class="impact-list"></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="models" class="catalog reveal">
+        <div class="section-head">
+          <span class="eyebrow">Catálogo dos modelos</span>
+          <h2>Os 40 modelos que atravessam cada lance antes da narrativa e do alerta.</h2>
+        </div>
+        <div class="catalog-toolbar">
+          <input id="model-search" type="search" placeholder="Buscar modelo por nome, categoria ou objetivo" />
+          <div id="catalog-total" class="counter-pill">40 modelos</div>
+        </div>
+        <div id="model-catalog" class="model-catalog"></div>
+      </section>
+
+      <section class="integrations reveal">
+        <div class="section-head centered">
+          <span class="eyebrow">Integrações para mídia, trading e operação</span>
+          <h2>Uma mesma camada de inteligência servindo produto, análise e distribuição.</h2>
+          <p class="section-copy">
+            O StatCore pode alimentar experiências live, mesas analíticas, squads de mídia,
+            times de trading e fluxos internos de monitoramento com a mesma linguagem de sinal.
+          </p>
+        </div>
+        <div class="integration-cloud">
+          <span class="integration-pill">Narrador</span>
+          <span class="integration-pill">Comentário estatístico</span>
+          <span class="integration-pill">Operação de mídia</span>
+          <span class="integration-pill">Trading desk</span>
+          <span class="integration-pill">App live</span>
+          <span class="integration-pill">Push alerts</span>
+          <span class="integration-pill">Scouting room</span>
+          <span class="integration-pill">Mesa tática</span>
+          <span class="integration-pill">CRM de highlights</span>
+        </div>
+      </section>
+
+      <section id="cta" class="cta reveal">
+        <div class="cta-copy">
+          <span class="eyebrow dark">Acesso</span>
+          <h2>Solicite acesso ao StatCore para piloto, operação ou mídia.</h2>
+          <p>
+            O fluxo já está preparado para demonstração privada. Use o formulário para
+            abrir a solicitação e direcionar a conversa comercial ou técnica.
+          </p>
+        </div>
+        <form id="access-form" class="access-form">
+          <label>
+            Nome
+            <input name="name" type="text" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" required />
+          </label>
+          <label>
+            Empresa
+            <input name="company" type="text" required />
+          </label>
+          <label>
+            Time ou operação de interesse
+            <input name="team" type="text" />
+          </label>
+          <label class="full">
+            Contexto
+            <textarea name="message" rows="4" placeholder="Descreva se o uso é mídia, trading, scouting, produto ou operação ao vivo."></textarea>
+          </label>
+          <button type="submit" class="primary-button">Solicitar acesso</button>
+          <div id="access-feedback" class="form-feedback" aria-live="polite"></div>
+        </form>
+      </section>
+    </main>
+
+    <script src="/assets/statcore.js" defer></script>
+  </body>
+</html>

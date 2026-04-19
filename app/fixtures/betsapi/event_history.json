@@ -1,0 +1,143 @@
+{
+  "success": 1,
+  "results": {
+    "h2h": [
+      {
+        "id": "2500001",
+        "sport_id": "1",
+        "league": {
+          "id": "94",
+          "name": "England Premier League",
+          "cc": "gb"
+        },
+        "home": {
+          "id": "17230",
+          "name": "Arsenal",
+          "cc": "gb"
+        },
+        "away": {
+          "id": "708",
+          "name": "Man City",
+          "cc": "gb"
+        },
+        "time": "1600617600",
+        "ss": "0-3",
+        "time_status": "3"
+      },
+      {
+        "id": "2500002",
+        "sport_id": "1",
+        "league": {
+          "id": "94",
+          "name": "England Premier League",
+          "cc": "gb"
+        },
+        "home": {
+          "id": "708",
+          "name": "Man City",
+          "cc": "gb"
+        },
+        "away": {
+          "id": "17230",
+          "name": "Arsenal",
+          "cc": "gb"
+        },
+        "time": "1593907200",
+        "ss": "2-1",
+        "time_status": "3"
+      }
+    ],
+    "home": [
+      {
+        "id": "2500010",
+        "sport_id": "1",
+        "league": {
+          "id": "94",
+          "name": "England Premier League",
+          "cc": "gb"
+        },
+        "home": {
+          "id": "708",
+          "name": "Man City",
+          "cc": "gb"
+        },
+        "away": {
+          "id": "5000",
+          "name": "Leicester",
+          "cc": "gb"
+        },
+        "time": "1602784800",
+        "ss": "2-5",
+        "time_status": "3"
+      },
+      {
+        "id": "2500011",
+        "sport_id": "1",
+        "league": {
+          "id": "94",
+          "name": "England Premier League",
+          "cc": "gb"
+        },
+        "home": {
+          "id": "708",
+          "name": "Man City",
+          "cc": "gb"
+        },
+        "away": {
+          "id": "5001",
+          "name": "Wolves",
+          "cc": "gb"
+        },
+        "time": "1601229600",
+        "ss": "3-1",
+        "time_status": "3"
+      }
+    ],
+    "away": [
+      {
+        "id": "2500020",
+        "sport_id": "1",
+        "league": {
+          "id": "94",
+          "name": "England Premier League",
+          "cc": "gb"
+        },
+        "home": {
+          "id": "5002",
+          "name": "Liverpool",
+          "cc": "gb"
+        },
+        "away": {
+          "id": "17230",
+          "name": "Arsenal",
+          "cc": "gb"
+        },
+        "time": "1601575200",
+        "ss": "3-1",
+        "time_status": "3"
+      },
+      {
+        "id": "2500021",
+        "sport_id": "1",
+        "league": {
+          "id": "94",
+          "name": "England Premier League",
+          "cc": "gb"
+        },
+        "home": {
+          "id": "5003",
+          "name": "Fulham",
+          "cc": "gb"
+        },
+        "away": {
+          "id": "17230",
+          "name": "Arsenal",
+          "cc": "gb"
+        },
+        "time": "1597492800",
+        "ss": "0-3",
+        "time_status": "3"
+      }
+    ]
+  }
+}

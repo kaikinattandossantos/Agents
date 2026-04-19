@@ -1,0 +1,63 @@
+{
+  "success": 1,
+  "results": {
+    "home": {
+      "formation": "4-3-3",
+      "startinglineup": [
+        {
+          "player": {
+            "id": "999001",
+            "name": "Ederson"
+          },
+          "shirtnumber": "31",
+          "pos": "Guard"
+        },
+        {
+          "player": {
+            "id": "999002",
+            "name": "Rodri"
+          },
+          "shirtnumber": "16",
+          "pos": "Midfielder"
+        },
+        {
+          "player": {
+            "id": "999003",
+            "name": "Raheem Sterling"
+          },
+          "shirtnumber": "7",
+          "pos": "Forward"
+        }
+      ]
+    },
+    "away": {
+      "formation": "3-4-3",
+      "startinglineup": [
+        {
+          "player": {
+            "id": "999011",
+            "name": "Bernd Leno"
+          },
+          "shirtnumber": "1",
+          "pos": "Guard"
+        },
+        {
+          "player": {
+            "id": "999012",
+            "name": "Dani Ceballos"
+          },
+          "shirtnumber": "8",
+          "pos": "Midfielder"
+        },
+        {
+          "player": {
+            "id": "999013",
+            "name": "Pierre-Emerick Aubameyang"
+          },
+          "shirtnumber": "14",
+          "pos": "Forward"
+        }
+      ]
+    }
+  }
+}

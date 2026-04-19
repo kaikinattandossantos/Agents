@@ -1,0 +1,63 @@
+{
+  "success": 1,
+  "results": [
+    {
+      "id": "2654397",
+      "sport_id": "1",
+      "time": "1602952200",
+      "time_status": "1",
+      "league": {
+        "id": "94",
+        "name": "England Premier League",
+        "cc": "gb"
+      },
+      "home": {
+        "id": "708",
+        "name": "Man City",
+        "image_id": "17",
+        "cc": "gb"
+      },
+      "away": {
+        "id": "17230",
+        "name": "Arsenal",
+        "image_id": "42",
+        "cc": "gb"
+      },
+      "ss": "1-0",
+      "scores": {
+        "2": {
+          "home": "1",
+          "away": "0"
+        },
+        "1": {
+          "home": "1",
+          "away": "0"
+        }
+      },
+      "stats": {
+        "attacks": ["145", "69"],
+        "dangerous_attacks": ["57", "30"],
+        "corners": ["6", "6"],
+        "goalattempts": ["9", "7"],
+        "off_target": ["8", "8"],
+        "on_target": ["5", "3"],
+        "penalties": ["0", "0"],
+        "possession_rt": ["56", "44"],
+        "redcards": ["0", "0"],
+        "saves": ["3", "4"],
+        "shots_blocked": ["4", "2"],
+        "substitutions": ["2", "3"],
+        "yellowcards": ["4", "1"],
+        "fouls": ["15", "10"],
+        "ball_safe": ["79", "79"]
+      },
+      "timer": {
+        "tm": 78,
+        "ts": 32,
+        "tt": "2",
+        "ta": 0,
+        "md": 1
+      }
+    }
+  ]
+}

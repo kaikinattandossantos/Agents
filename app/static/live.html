@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Realtime Match Analyst</title>
+    <link rel="stylesheet" href="/assets/live.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <article class="panel hero-card">
+          <span class="eyebrow">StatsBomb x BetsAPI</span>
+          <h1>Realtime match analyst para acompanhar seu time lance a lance.</h1>
+          <p>
+            Busca jogos em andamento via BetsAPI, cruza o contexto com a base local do
+            StatsBomb e produz scorecards para todos os modelos, mais leitura por agents
+            de narração, estatística, comportamento e tática.
+          </p>
+          <form id="search-form" class="search-form">
+            <input
+              id="team-input"
+              name="team"
+              type="search"
+              autocomplete="off"
+              placeholder="Digite seu time. Ex.: Palmeiras, Arsenal, Man City"
+            />
+            <button type="submit">Buscar jogo ao vivo</button>
+          </form>
+          <div id="warning-banner" class="warning"></div>
+        </article>
+
+        <aside class="panel hero-card hero-meta">
+          <div class="meta-grid">
+            <div class="meta-box">
+              <div class="meta-label">Fonte realtime</div>
+              <div class="meta-value">BetsAPI</div>
+            </div>
+            <div class="meta-box">
+              <div class="meta-label">Base histórica</div>
+              <div class="meta-value">StatsBomb local</div>
+            </div>
+            <div class="meta-box">
+              <div class="meta-label">Atualização</div>
+              <div class="meta-value">15s</div>
+            </div>
+            <div class="meta-box">
+              <div class="meta-label">Modelos expostos</div>
+              <div id="model-counter" class="meta-value">40</div>
+            </div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-label">Modo operacional</div>
+            <div class="meta-value">ML + narrativa GPT-5.4</div>
+            <p>
+              O motor calcula o snapshot, resume o que importa em linguagem simples e guarda
+              o histórico dos lances explicados para consulta posterior.
+            </p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="content-grid">
+        <aside class="sidebar">
+          <article class="panel section-card">
+            <h2 class="section-title">Jogos encontrados</h2>
+            <div id="search-results" class="result-list">
+              <div class="empty-state">
+                Procure um time para listar jogos em andamento e escolher o foco da análise.
+              </div>
+            </div>
+          </article>
+
+          <article class="panel section-card">
+            <h2 class="section-title">Alertas realtime</h2>
+            <div id="alert-list" class="alert-list">
+              <div class="empty-state">Nenhum jogo selecionado.</div>
+            </div>
+          </article>
+
+          <article class="panel section-card">
+            <h2 class="section-title">Timeline explicada</h2>
+            <div class="timeline-toolbar" role="tablist" aria-label="Modo da narrativa">
+              <button type="button" class="timeline-mode is-active" data-narrative-mode="short_text">Curto</button>
+              <button type="button" class="timeline-mode" data-narrative-mode="tactical_text">Tático</button>
+              <button type="button" class="timeline-mode" data-narrative-mode="journalistic_text">Jornalístico</button>
+              <button type="button" class="timeline-mode" data-narrative-mode="tip_text">Com dica</button>
+            </div>
+            <div id="timeline" class="timeline-list">
+              <div class="empty-state">Selecione um jogo para acompanhar a leitura do lance em linguagem simples.</div>
+            </div>
+          </article>
+        </aside>
+
+        <section class="main-stack">
+          <article class="panel section-card scoreboard">
+            <div class="scoreboard-head">
+              <div>
+                <span class="eyebrow">Match State</span>
+                <div class="score-line">
+                  <div id="teams-line" class="teams">Nenhum jogo selecionado</div>
+                  <div id="score-line" class="score">-</div>
+                  <div id="clock-line" class="clock">--</div>
+                </div>
+                <div id="match-meta" class="pill">Aguardando seleção</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel section-card ai-query-panel">
+            <div class="ai-query-head">
+              <div>
+                <h2 class="section-title">Consulta IA</h2>
+                <small id="ai-query-meta">Aguardando snapshot narrado.</small>
+              </div>
+              <button type="button" id="ai-query-open" class="timeline-mode" disabled>Ver payload e prompts</button>
+            </div>
+            <div id="ai-query-result" class="ai-query-result">
+              <div class="empty-state">O resumo da consulta IA aparece aqui assim que o snapshot for narrado.</div>
+            </div>
+          </article>
+
+          <article class="panel section-card">
+            <h2 class="section-title">Agents</h2>
+            <div id="agent-grid" class="agent-grid">
+              <div class="empty-state">Os agents aparecem depois que o snapshot realtime é carregado.</div>
+            </div>
+          </article>
+
+          <article class="panel section-card">
+            <h2 class="section-title">Baselines locais</h2>
+            <div id="baseline-grid" class="baseline-grid">
+              <div class="empty-state">Baselines StatsBomb serão exibidos aqui.</div>
+            </div>
+          </article>
+
+          <article class="panel section-card">
+            <h2 class="section-title">Estatísticas ao vivo</h2>
+            <div id="stats-grid" class="stats-grid">
+              <div class="empty-state">As estatísticas do evento aparecem aqui.</div>
+            </div>
+          </article>
+
+          <article class="panel section-card">
+            <h2 class="section-title">Modelo por modelo</h2>
+            <div id="model-grid" class="model-grid">
+              <div class="empty-state">
+                Os 40 scorecards analíticos serão renderizados aqui depois da seleção do jogo.
+              </div>
+            </div>
+          </article>
+
+          <article class="panel section-card">
+            <h2 class="section-title">Contexto e histórico</h2>
+            <div id="history-grid" class="history-list">
+              <div class="empty-state">Sem histórico adicional até selecionar um jogo.</div>
+            </div>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <dialog id="ai-query-modal" class="ai-modal">
+      <div class="ai-modal-head">
+        <div>
+          <strong>Consulta IA do snapshot</strong>
+          <small id="ai-modal-meta">Sem payload carregado.</small>
+        </div>
+        <button type="button" id="ai-query-close" class="timeline-mode">Fechar</button>
+      </div>
+      <div class="ai-modal-grid">
+        <section class="ai-modal-section">
+          <h3>Prompt de sistema</h3>
+          <pre id="ai-system-prompt" class="ai-modal-pre"></pre>
+        </section>
+        <section class="ai-modal-section">
+          <h3>Prompt de usuário</h3>
+          <pre id="ai-user-prompt" class="ai-modal-pre"></pre>
+        </section>
+        <section class="ai-modal-section">
+          <h3>Dados enviados</h3>
+          <pre id="ai-request-payload" class="ai-modal-pre"></pre>
+        </section>
+        <section class="ai-modal-section">
+          <h3>Resultado da IA</h3>
+          <pre id="ai-response-payload" class="ai-modal-pre"></pre>
+        </section>
+      </div>
+    </dialog>
+
+    <script src="/assets/live.js" defer></script>
+  </body>
+</html>

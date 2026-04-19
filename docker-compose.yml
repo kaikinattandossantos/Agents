@@ -1,0 +1,20 @@
+services:
+  statcore:
+    container_name: statcore
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    environment:
+      APP_HOST: 0.0.0.0
+      APP_PORT: 8000
+      RUN_MIGRATIONS: "1"
+      DATASET_SEARCH_ROOT: /app
+      MODEL_ARTIFACTS_DIR: /app/artifacts
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./datasets:/app/datasets:ro
+      - ./artifacts:/app/artifacts
+    restart: unless-stopped

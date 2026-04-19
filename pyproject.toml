@@ -1,0 +1,29 @@
+[project]
+name = "statsbomb-local-api"
+version = "0.1.0"
+description = "Local StatsBomb Open Data ingestion pipeline and FastAPI service backed by PostgreSQL."
+readme = "README.md"
+requires-python = "==3.14.3"
+dependencies = [
+  "alembic>=1.16,<2.0",
+  "fastapi>=0.116,<1.0",
+  "httpx>=0.28,<1.0",
+  "psycopg[binary]>=3.2,<4.0",
+  "pydantic>=2.11,<3.0",
+  "pydantic-settings>=2.10,<3.0",
+  "python-dotenv>=1.1,<2.0",
+  "scikit-learn>=1.6,<2.0",
+  "sqlalchemy>=2.0,<3.0",
+  "uvicorn>=0.35,<1.0",
+]
+
+[build-system]
+requires = ["setuptools>=80", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
